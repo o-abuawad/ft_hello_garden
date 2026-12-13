@@ -1,8 +1,11 @@
 def ft_count_harvest_recursive():
-    i = 1
-
     days = int(input("Days until harvest: "))
-    while i <= days:
-        print("Day ", i)
-        i += 1
+
+    def count_days(current: int) -> None:
+        if current > days:
+            return
+        print(f"Day {current}")
+        count_days(current + 1)
+
+    count_days(1)
     print("Harvest time!")
