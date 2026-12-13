@@ -3,11 +3,3 @@ def ft_count_harvest_iterative():
     for i in range(1, days + 1):
         print("Day ", i)
     print("Harvest time!")
-
-def ft_count_harvest_recursive():
-    i = 1
-
-    while i <= 5:
-        print("Day ", i)
-        i += 1
-    print("Harvest time!")
