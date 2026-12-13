@@ -1,4 +1,4 @@
-def ft_seed_inventory(seed_type: str, quantity:int, unit: str):
+def ft_seed_inventory(seed_type: str, quantity: int, unit: str):
     if unit not in ("packets", "grams", "area"):
         return
     if seed_type not in ("carrot", "tomato", "lettuce"):
@@ -11,7 +11,6 @@ def ft_seed_inventory(seed_type: str, quantity:int, unit: str):
         sec_part = "grams total"
     elif unit == "area":
         sec_part = "square meters"
-
 
     if seed_type == "tomato":
         print(f"Tomato seeds: {quantity} {sec_part}")
